@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.vscode/
+real-folder-all-duplicates.csv
+real-report-duplicates.csv
